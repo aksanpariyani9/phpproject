@@ -19,10 +19,10 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     // ✅ Logo Upload Code
     $logo = "";
     if (!empty($_FILES['logo']['name'])) {
-        if (!is_dir("uploads/logo")) {
-            mkdir("uploads/logo", 0777, true);
+        if (!is_dir("../uploads/logo")) {
+            mkdir("../uploads/logo", 0777, true);
         }
-        $logo = "uploads/logo/" . time() . "_" . basename($_FILES['logo']['name']);
+        $logo = "../uploads/logo/" . time() . "_" . basename($_FILES['logo']['name']);
         move_uploaded_file($_FILES['logo']['tmp_name'], $logo);
     }
 

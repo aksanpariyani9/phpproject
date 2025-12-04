@@ -1,0 +1,20 @@
+@font-face {
+    font-family: main;
+    src: url(inter.ttf);
+}
+
+@font-face {
+    font-family: heading;
+    src: url(playfair.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    transition: all 0.5s ease;
+    font-family: main;
+}
+
+.head-text {
+    font-family: heading;
+}
